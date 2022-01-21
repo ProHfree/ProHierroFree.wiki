@@ -10,12 +10,11 @@ Pro-Hierro profesional es un programa que funciona al interior delAutoCAD.
 Utilizando cajas de diálogo, el usuario de una manera muy gentil puede dibujar varios tipos de hierros estructurales, ya sean estos tipos I, C, O, G, o L, asignándoles a estos varias características como las de diámetro de varillas (Fi o ∅), la cantidad, marcas y dimensiones. Los datos anteriores se emplearán para calcular y dibujar automáticamente la planilla de hierros.Pro-Hierro brinda también ayudas para facilitar el dibujo de los planos estructurales como por ejemplo, las plantas de cimentación, plantas de losa, vigas, columnas, estribos, gradas, bloques para alivianamiento, etc 
 ### Screenshot
 ![Image text](https://www.united-internet.de/fileadmin/user_upload/Brands/Downloads/Logo_IONOS_by.jpg)
-## Technologies
+## Pre-requisitos
 ***
-A list of technologies used within the project:
-* [Technologie name](https://example.com): Version 12.3 
-* [Technologie name](https://example.com): Version 2.34
-* [Library name](https://example.com): Version 1234
+* Descargar progrma de Autocad, compatible hasta la version 2022
+* Descargar todos los archivos de ProHierro Profesional
+
 ## Installation
 ***
 A little intro about the installation. 
