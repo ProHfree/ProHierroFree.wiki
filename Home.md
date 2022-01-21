@@ -16,7 +16,8 @@ Utilizando cajas de diálogo, el usuario de una manera muy gentil puede dibujar 
 * Descargar todos los archivos de ProHierro Profesional
 ## Wiki 📖
 ## Versiones
-
+## Autores ✒️
+## Licencia 📄
 ## Collaboration
 ***
 Give instructions on how to collaborate with your project.
