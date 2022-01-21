@@ -12,7 +12,7 @@ Utilizando cajas de diálogo, el usuario de una manera muy gentil puede dibujar 
 ![Image text](https://www.united-internet.de/fileadmin/user_upload/Brands/Downloads/Logo_IONOS_by.jpg)
 ## Pre-requisitos
 ***
-* Descargar progrma de Autocad, compatible hasta la version 2022
+* Descargar programa de Autocad, compatible hasta la version 2022
 * Descargar todos los archivos de ProHierro Profesional
 
 ## Installation
