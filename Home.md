@@ -14,7 +14,7 @@ Utilizando cajas de diálogo, el usuario de una manera muy gentil puede dibujar 
 ***
 
 ### Screenshot
-![Image text](https://www.united-internet.de/fileadmin/user_upload/Brands/Downloads/Logo_IONOS_by.jpg)
+
 ## Pre-requisitos 📋
 ***
 * Descargar programa de Autocad, compatible hasta la version 2022
