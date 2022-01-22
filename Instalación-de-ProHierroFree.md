@@ -1,6 +1,6 @@
 Descargar todos los archivos del repositorio.
 En AutoCAD ejecutar el siguiente comando: 
-file:///C:/Users/estefania/Pictures/tempsnip.png
+![](file:///C:/Users/estefania/Pictures/tempsnip.png)
 ```
 $ APPLOAD
 ```
