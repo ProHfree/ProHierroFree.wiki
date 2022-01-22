@@ -1,6 +1,6 @@
 Descargar todos los archivos del repositorio.
 En AutoCAD ejecutar el siguiente comando: 
-<IMG SRC="sugeren.gif" ALIGN=LEFT>
+<IMG SRC="" ALIGN=LEFT>
 ```
 $ APPLOAD
 ```
