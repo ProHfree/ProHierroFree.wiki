@@ -1,7 +1,7 @@
 ## Taba de contenidos
 1. [Informacion General](#Informacion_General)
 2. [Pre-requisitos ](#Pre-requisitos )
-3. [Installation](#installation)
+3. [Instalación](#Instalación)
 4. [Versionado ](#Versionado )
 5. [Autores](#Autores)
 6. [Licencia](#Licencia)
@@ -19,6 +19,7 @@ Utilizando cajas de diálogo, el usuario de una manera muy gentil puede dibujar 
 ***
 * Descargar programa de Autocad, compatible hasta la version 2022
 * Descargar todos los archivos de ProHierro Profesional
+###Instalación
 ### Versionado 
 ### Autores 
 ### Licencia 
