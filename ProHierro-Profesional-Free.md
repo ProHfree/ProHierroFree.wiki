@@ -5,7 +5,7 @@
 4. [Versionado ](#Versionado )
 5. [Autores](#Autores)
 6. [Licencia](#Licencia)
-7.[Recomendaciones](# Recomendaciones)
+7. [Recomendaciones](#Recomendaciones)
 ### Informacion_General 
 ***
 > ![This is an image](https://github.com/chdavid97/Prohierro-free/blob/03c07a8cb4eb96a0b49ae5584b9090530b324258/Templates/headerimg.png)
