@@ -1,10 +1,10 @@
 ## Table of Contents
-1. [Informacion General](#Informacion General)
+1. [Informacion General](#InformacionGeneral)
 2. [Technologies](#technologies)
 3. [Installation](#installation)
 4. [Collaboration](#collaboration)
 5. [FAQs](#faqs)
-### Informacion General  🔧
+### InformacionGeneral 
 ***
 > ![This is an image](https://github.com/chdavid97/Prohierro-free/blob/03c07a8cb4eb96a0b49ae5584b9090530b324258/Templates/headerimg.png)
 
