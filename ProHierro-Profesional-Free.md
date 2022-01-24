@@ -22,5 +22,18 @@ Utilizando cajas de diálogo, el usuario de una manera muy gentil puede dibujar 
 ### Instalación
 ### Versionado 
 ### Autores 
+* Ing Gustavo Navas
+* Ing Wladimir Naranjo
+* Ing Alexander Gavilanes
+* Ing María Teresa Flores
+* Ing Alfonso López
+* Ing Karla Muñoz
+* Ing Pablo Herrera
+* Ing Mauricio Muñoz
+* Ing Leonardo Cárdenas
+* Ing Katherine Ochoa
+* Ing Luis Salas
+* Ing Daniel Solano
+* Ing Glenda Tapia
 ### Licencia 
 ### Recomendaciones
