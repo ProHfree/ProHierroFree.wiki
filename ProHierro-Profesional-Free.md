@@ -1,4 +1,4 @@
-## Table of Contents
+## Taba de contenidos
 1. [Informacion General](#Informacion_General)
 2. [Pre-requisitos ](#Pre-requisitos )
 3. [Installation](#installation)
