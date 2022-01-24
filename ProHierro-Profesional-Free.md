@@ -21,6 +21,12 @@ Utilizando cajas de diálogo, el usuario de una manera muy gentil puede dibujar 
 * Descargar todos los archivos de ProHierro Profesional
 ### Instalación
 ### Versionado 
+La primera versión de ProHierro Profesional en Enero 1994 Luego se opton por una versión por años
+
+* ProHierro Profesional 2004
+* ProHierro Profesional 2007
+* ProHierro Profesional 2014
+
 ### Autores 
 * Ing Gustavo Navas
 * Ing Wladimir Naranjo
