@@ -2,8 +2,10 @@
 1. [Informacion General](#Informacion_General)
 2. [Pre-requisitos ](#Pre-requisitos )
 3. [Installation](#installation)
-4. [Collaboration](#collaboration)
-5. [FAQs](#faqs)
+4. [Versionado ](#Versionado )
+5. [Autores](#Autores)
+6. [Licencia](#Licencia)
+7.[Recomendaciones](# Recomendaciones)
 ### Informacion_General 
 ***
 > ![This is an image](https://github.com/chdavid97/Prohierro-free/blob/03c07a8cb4eb96a0b49ae5584b9090530b324258/Templates/headerimg.png)
@@ -17,7 +19,7 @@ Utilizando cajas de diálogo, el usuario de una manera muy gentil puede dibujar 
 ***
 * Descargar programa de Autocad, compatible hasta la version 2022
 * Descargar todos los archivos de ProHierro Profesional
-## Versionado 📌
-## Autores ✒️
-## Licencia 📄
-
+### Versionado 
+### Autores 
+### Licencia 
+### Recomendaciones
