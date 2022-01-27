@@ -5,7 +5,7 @@
 4. [Versionado ](#Versionado )
 5. [Autores](#Autores)
 6. [Licencia](#Licencia)
-7. [Recomendaciones](#Recomendaciones)
+
 ### Informacion_General 
 ***
 > ![This is an image](https://github.com/chdavid97/Prohierro-free/blob/03c07a8cb4eb96a0b49ae5584b9090530b324258/Templates/headerimg.png)
@@ -105,4 +105,3 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
-### Recomendaciones
