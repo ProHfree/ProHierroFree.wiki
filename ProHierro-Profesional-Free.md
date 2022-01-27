@@ -11,6 +11,7 @@
 > ![This is an image](https://github.com/chdavid97/Prohierro-free/blob/03c07a8cb4eb96a0b49ae5584b9090530b324258/Templates/headerimg.png)
 
 
+
 Pro-Hierro profesional es un programa que funciona al interior de AutoCAD.
 Utilizando cajas de diálogo, el usuario de una manera muy gentil puede dibujar varios tipos de hierros estructurales, ya sean estos tipos I, C, O, G, o L, asignándoles a estos varias características como las de diámetro de varillas (Fi o ∅), la cantidad, marcas y dimensiones. Los datos anteriores se emplearán para calcular y dibujar automáticamente la planilla de hierros.Pro-Hierro brinda también ayudas para facilitar el dibujo de los planos estructurales como por ejemplo, las plantas de cimentación, plantas de losa, vigas, columnas, estribos, gradas, bloques para alivianamiento, etc 
 ***
@@ -20,12 +21,53 @@ Utilizando cajas de diálogo, el usuario de una manera muy gentil puede dibujar 
 * Descargar programa de Autocad, compatible hasta la version 2022
 * Descargar todos los archivos de ProHierro Profesional
 ### Instalación
-### Versionado 
-La primera versión de ProHierro Profesional en Enero 1994 Luego se opton por una versión por años
 
-* ProHierro Profesional 2004
-* ProHierro Profesional 2007
-* ProHierro Profesional 2014
+* Descargar todos los archivos de este repositorio.
+* En AutoCAD abrimos un nuevo dibujo.
+* En la interfaz del nuevo dibujo, se procede a ejecutar el siguiente comando:
+```
+APPLOAD
+```
+
+* Dirigirse a la carpeta que contiene los archivos descargados y cargar aquellos que tienen extensión .lsp
+![This is an image](https://github.com/chdavid97/Prohierro-free/blob/master/Fotos%20wiki/Appload.png)
+
+
+Como se puede visualizar en la imagen.
+Los archivos son:
+  * CAMBIAR.LSP
+  * datext.LSP
+  * Graficos.LSP
+  * LAYER-1.LSP
+  * LEER.LSP
+  * OBTENER.LSP
+  * ph.LSP
+  * plancorte.LSP
+* Dentro de la misma interfaz,existe la opción cargar al incio, dar clic en contenido y agregar el archivo ph.lsp
+![This is an image](https://github.com/chdavid97/Prohierro-free/blob/master/Fotos%20wiki/appload2.png)
+
+
+(Ya que este archivo contiene todas las funciones del software, y es el que arranca todos los demas archivos.)
+* Ejecutar el comando 
+ ```
+CONFIG
+```
+* Dirigirse a la pestaña archivos> Ruta de búsqueda de archivo de soporte, Como se observa en la imagen.
+![This is an image](https://github.com/chdavid97/Prohierro-free/blob/master/Fotos%20wiki/configuracion.png)
+* Dar clic en añadir>examinar y seleccionar la carpeta descargada, despues dar clic en aplicar>aceptar.
+
+* Luego en AutoCAD ejecutar el comando.
+ ```
+PH
+```
+* Finalemente aparecera la interfaz de ProHierro Profesional.
+
+![This is an image](https://github.com/chdavid97/Prohierro-free/blob/master/Fotos%20wiki/prohierro.PNG)
+### Versionado 
+Esta es la primera version de ProHierro Profesional Free v1.
+Liberacion del codigo.
+Compatibilidad con AutoCad 2022.
+Dentro del software
 
 ### Autores 
 * Ing Gustavo Navas
