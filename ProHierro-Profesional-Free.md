@@ -69,6 +69,7 @@ Liberacion del codigo.
 Compatibilidad con AutoCad 2022.
 Dentro del software
 
+
 ### Autores 
 * Ing Gustavo Navas
 * Ing Wladimir Naranjo
@@ -83,7 +84,9 @@ Dentro del software
 * Ing Luis Salas
 * Ing Daniel Solano
 * Ing Glenda Tapia
+
 ### Licencia 
+
 MIT License
 
 Copyright (c) 2021 ProHfree
