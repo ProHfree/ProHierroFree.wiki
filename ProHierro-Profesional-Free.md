@@ -64,7 +64,7 @@ PH
 * Finalemente aparecera la interfaz de ProHierro Profesional.
 
 ![This is an image](https://github.com/chdavid97/Prohierro-free/blob/master/Fotos%20wiki/prohierro.PNG)
-### Ejercicio_práctico
+### Ejercicio_practico
 
 Como ayuda del funcionamiento de ProHierro Profesional se recomienda realizar el siguiente ejercicio práctico.
 
