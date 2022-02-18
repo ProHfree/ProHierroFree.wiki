@@ -2,9 +2,10 @@
 1. [Informacion General](#Informacion_General)
 2. [Pre-requisitos ](#Pre-requisitos )
 3. [Instalación](#Instalación)
-4. [Versionado ](#Versionado )
-5. [Autores](#Autores)
-6. [Licencia](#Licencia)
+4. [Ejercicio practico](#Ejercicio_practico)
+5. [Versionado ](#Versionado )
+6. [Autores](#Autores)
+7. [Licencia](#Licencia)
 
 ### Informacion_General 
 ***
@@ -63,6 +64,13 @@ PH
 * Finalemente aparecera la interfaz de ProHierro Profesional.
 
 ![This is an image](https://github.com/chdavid97/Prohierro-free/blob/master/Fotos%20wiki/prohierro.PNG)
+### Ejercicio_práctico
+
+Como ayuda del funcionamiento de ProHierro Profesional se recomienda realizar el siguiente ejercicio práctico.
+
+https://1drv.ms/b/s!Am_2H-Elr5KKbltG6xtSq94brcQ?e=NN2gCj
+
+
 ### Versionado 
 Esta es la primera version de ProHierro Profesional Free v1.
 Liberacion del codigo.
