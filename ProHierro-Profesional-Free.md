@@ -2,7 +2,7 @@
 1. [Informacion General](#Informacion_General)
 2. [Pre-requisitos ](#Pre-requisitos )
 3. [Instalación](#Instalación)
-4. [Ejercicio practico](#Ejercicio_practico)
+4. [Ejercicio práctico](#Ejercicio_práctico)
 5. [Versionado ](#Versionado )
 6. [Autores](#Autores)
 7. [Licencia](#Licencia)
@@ -64,7 +64,7 @@ PH
 * Finalemente aparecera la interfaz de ProHierro Profesional.
 
 ![This is an image](https://github.com/chdavid97/Prohierro-free/blob/master/Fotos%20wiki/prohierro.PNG)
-### Ejercicio_practico
+### Ejercicio_práctico
 
 Como ayuda del funcionamiento de ProHierro Profesional se recomienda realizar el siguiente ejercicio práctico.
 
